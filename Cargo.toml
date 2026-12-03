@@ -6,5 +6,9 @@ license = "MIT OR Apache-2.0"
 edition = "2024"
 rust-version = "1.100.0"
 
+[[bin]]
+name = "fetch"
+test = false
+
 [dependencies]
 fixedbitset = "0.5.9"
