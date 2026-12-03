@@ -22,9 +22,9 @@ fn part1(s: &str) -> usize {
                 // Top right
                 && map.contains(i + offset)
                 // Bottom left
-                && map.contains(i + offset * extent)
+                && map.contains(i + (offset * extent))
                 // Bottom right
-                && map.contains(i + offset * extent + offset)
+                && map.contains((i + offset) + (offset * extent))
         })
         .count()
 }
