@@ -6,7 +6,7 @@ My Advent of Code 2026 solutions.
 
 Use the `fetch` utility:
 
-```
+```sh
 cargo run --bin fetch -- "<session token>"
 
 # Or
