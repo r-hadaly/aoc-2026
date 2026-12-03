@@ -20,6 +20,14 @@ fn main() -> Result<(), Box<dyn Error>> {
         let url = format!("https://adventofcode.com/2026/day/{day}/input");
         let output_path = manifest_dir().join(format!("res/day-{day:02}.txt"));
 
+        if output_path.exists() {
+            eprintln!("skipping day {day} (already exists)");
+
+            continue;
+        }
+
+        eprintln!("fetching day {day}");
+
         let output = Command::new("curl")
             .arg(url)
             .arg("--cookie")
