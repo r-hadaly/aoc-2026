@@ -11,4 +11,5 @@ name = "fetch"
 test = false
 
 [dependencies]
+# `day-03`
 fixedbitset = "0.5.9"
