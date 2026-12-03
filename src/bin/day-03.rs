@@ -74,7 +74,7 @@ mod tests {
     #[test]
     fn part1() {
         #[rustfmt::skip]
-        const ONE_SQUARE: [&str; 4] = [
+        let one_square = [
             concat!(
                 "#...#\n",
                 ".....\n",
@@ -105,7 +105,7 @@ mod tests {
             ),
         ];
 
-        for s in ONE_SQUARE {
+        for s in one_square {
             assert_eq!(super::part1(s), 1);
         }
     }
