@@ -5,3 +5,6 @@ license = "MIT OR Apache-2.0"
 
 edition = "2024"
 rust-version = "1.100.0"
+
+[dependencies]
+fixedbitset = "0.5.9"
