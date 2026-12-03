@@ -13,6 +13,8 @@ fn part1(s: &str) -> usize {
     (0..map.len())
         .filter(|&i| map.contains(i))
         .flat_map(|i| {
+            // The amount of possible offsets is equal to the amount
+            // remaining rows/columns, whichever is smaller
             (1..(extent - i / extent).min(extent - i % extent))
                 .map(move |offset| (i, offset))
         })
