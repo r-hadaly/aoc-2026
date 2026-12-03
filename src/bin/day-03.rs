@@ -10,8 +10,7 @@ fn main() {
 fn part1(s: &str) -> usize {
     let (map, extent) = parse_map(s);
 
-    (0..map.len())
-        .filter(|&i| map.contains(i))
+    map.ones()
         .flat_map(|i| {
             // The amount of possible offsets is equal to the amount
             // remaining rows/columns, whichever is smaller
