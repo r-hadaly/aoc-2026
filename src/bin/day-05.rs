@@ -39,8 +39,8 @@ fn part2(s: &str) -> usize {
         let result = eval(*n, op);
 
         if result / 10_000 == 0 && !reachable.contains(&result) {
-            stack.push((result, 0));
             reachable.insert(result);
+            stack.push((result, 0));
 
             continue;
         }
