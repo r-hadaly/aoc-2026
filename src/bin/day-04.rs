@@ -9,8 +9,9 @@ fn part1(s: &str) -> usize {
     debug_assert!(s.is_ascii());
 
     s.lines()
-        .map(|line| line.as_bytes())
-        .map(|barcode| {
+        .map(|line| {
+            let barcode = line.as_bytes();
+
             for len in 1..barcode.len() {
                 if (0..len).all(|i| {
                     let mut column = barcode[i..].iter().step_by(len);
